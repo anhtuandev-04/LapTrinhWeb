@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function display_date() {
+            var today = new Date();
+            var date = today.getDate();
+            var month = today.getMonth();
+            month++;
+            var year = today.getFullYear();
+            alert("Today date is: " + date + "/" + month + "/" + year);
+        }
+        display_date();
+    </script>
+</body>
+</html>

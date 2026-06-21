@@ -1,0 +1,54 @@
+.body-tuyendung{
+	/* margin: 50px ;
+	width: 90%; */
+	padding: 2%;
+    max-width: 1200px; 
+    margin: auto;
+	box-sizing: border-box;
+}
+.tuyendung-header{
+	height: 40px;
+	font-weight: bold;
+	line-height: 40px;
+	padding-left: 10px;
+	background: rgb(255, 192, 238);
+}
+.tuyendung-info{
+	margin: 10px;
+	font-size: 1.1rem;
+}
+.tieude{
+	color: rgb(126, 213, 39);
+	text-align: center;
+	font-size: 28px;
+}
+.tuyendung-noidung{
+	margin:10px 0 15px 25px;
+}
+ul li span{
+	font-weight: bold;
+	color: rgb(255, 149, 0);
+}
+
+ul.tuyendung-noidung li {
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .tuyendung-header {
+        height: auto; 
+        padding: 10px; 
+    }
+
+    .tieude {
+        font-size: 24px;
+    }
+
+    .tuyendung-info {
+        font-size: 1rem; 
+    }
+
+    .tuyendung-noidung {
+        margin: 10px 0 15px 15px; 
+    }
+}

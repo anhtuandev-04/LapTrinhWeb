@@ -1,0 +1,141 @@
+/* .listDonHang {
+    display: none;
+} */
+
+.infoUser table {
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.infoUser table th {
+    font-size: 26px;
+    font-weight: bold;
+    padding: 10px 5px;
+}
+
+.infoUser table td {
+    font-size: 18px;
+}
+.infoUser table td:first-child {
+    font-weight: bold;
+    text-align: right;
+}
+
+.infoUser input {
+    font-size: 20px;
+    border-radius: 5px;
+    text-align: center;
+    transition-duration: .15s;
+    border: 1px solid #aaa;
+}
+
+.infoUser input:read-only {
+    border: 1px solid transparent;
+}
+
+/* Nút sửa thông tin */
+.infoUser .fa-pencil {
+    text-align: center;
+    border-radius: 5px;
+    font-size: 1em;
+    padding: 7px;
+    transition-duration: .2s;
+    cursor: pointer;
+    min-width: 70px;
+}
+
+.infoUser .fa-pencil:hover {
+    background-color: #ccc;
+    color: #444;
+}
+
+/* Thay đổi mật khẩu */
+#khungDoiMatKhau {
+    padding: 0;
+    border-bottom: 1px solid #ccc;
+    border-top: 1px solid #ccc;
+}
+#khungDoiMatKhau tr td {
+    padding: 0;
+}
+#khungDoiMatKhau tr td div {
+    max-height: 0;
+    /* box-sizing: border-box; */
+    overflow: hidden;
+    transition-duration: 0.3s;
+}
+
+/* active */
+#khungDoiMatKhau.active, #khungDoiMatKhau.active tr td {
+    padding: 5px 0;
+}
+#khungDoiMatKhau.active td div {
+    max-height: 100px;
+    transition-duration: 0.6s;
+}
+
+#khungDoiMatKhau button {
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+#khungDoiMatKhau button:hover {
+    background-color: rgb(120, 212, 120);
+}
+
+/* Thêm phong cách cho phần đăng nhập và đăng ký tài khoản */
+#loginForm, #registerForm {
+    background-color: #f9f9f9; /* Nền sáng */
+    border: 1px solid #ddd; /* Đường viền nhẹ */
+    border-radius: 10px; /* Bo tròn góc */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Đổ bóng nhẹ */
+    padding: 20px; /* Khoảng cách bên trong */
+    margin: 20px auto; /* Căn giữa */
+    max-width: 400px; /* Chiều rộng tối đa */
+}
+
+#loginForm h2, #registerForm h2 {
+    text-align: center; /* Căn giữa tiêu đề */
+    font-size: 24px; /* Kích thước font lớn */
+    color: #333; /* Màu chữ tối */
+    margin-bottom: 20px; /* Khoảng cách dưới tiêu đề */
+}
+
+#loginForm input, #registerForm input {
+    width: calc(100% - 20px); /* Chiều rộng 100% trừ padding */
+    padding: 10px; /* Padding bên trong */
+    margin: 10px 0; /* Khoảng cách giữa các trường nhập */
+    border-radius: 5px; /* Bo tròn góc */
+    border: 1px solid #aaa; /* Đường viền */
+    font-size: 18px; /* Kích thước font */
+    transition: border-color 0.2s; /* Hiệu ứng chuyển đổi */
+}
+
+#loginForm input:focus, #registerForm input:focus {
+    border-color: #66afe9; /* Màu viền khi được chọn */
+    outline: none; /* Bỏ viền mặc định */
+}
+
+#loginForm button, #registerForm button {
+    width: 100%; /* Chiều rộng 100% */
+    padding: 10px; /* Padding bên trong */
+    border-radius: 5px; /* Bo tròn góc */
+    border: none; /* Bỏ đường viền */
+    background-color: #5cb85c; /* Màu nền xanh lá */
+    color: white; /* Màu chữ trắng */
+    font-size: 18px; /* Kích thước font */
+    cursor: pointer; /* Con trỏ tay khi hover */
+    transition: background-color 0.3s; /* Hiệu ứng chuyển đổi */
+}
+
+#loginForm button:hover, #registerForm button:hover {
+    background-color: #4cae4c; /* Màu nền khi hover */
+}
+
+#loginForm .error, #registerForm .error {
+    color: red; /* Màu chữ đỏ cho thông báo lỗi */
+    font-size: 14px; /* Kích thước font nhỏ hơn */
+    margin-top: -10px; /* Khoảng cách âm cho gần hơn */
+}

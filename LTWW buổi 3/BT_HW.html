@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Layout</title>
+    <style>
+        a:hover{
+          color: red;  
+        }
+    </style>
+</head>
+<body>
+    <!-- Bài 1 -->
+    <h3>Table headers:</h3>
+    <table border="1">
+        <tr>
+          <th>Name</th>
+          <th>Telephone</th>
+          <th>Telephone</th>
+        </tr>
+        <tr>
+          <td>Bill Gates</td>
+          <td>555 77 854</td>
+          <td>555 77 855</td>
+        </tr>
+    </table>
+
+        <h3>Vertical headers:</h3>
+    <table border="1">
+        <tr>
+            <th>First Name:</th>
+            <td>Bill Gates</td>
+        </tr>
+        <tr>
+          <th>Telephone:</th>
+          <td>555 77 854</td>
+        </tr>
+        <tr>
+          <th>Telephone:</th>
+          <td>555 77 855</td>
+        </tr>
+    </table>
+    <!-- Bài 2 -->
+    <h3>Table headers:</h3>
+    <table border="1">
+        <tr>
+          <th>Name</th>
+          <th>Telephone</th>
+          <th>Telephone</th>
+        </tr>
+        <tr>
+            <td>Bill Gates</td>
+            <td colspan="2">
+                <table>
+                    <tr>
+                        <td>555 77 854</td>
+                        <td>555 77 855</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+        <h3>Vertical headers:</h3>
+    <table border="1">
+        <tr>
+            <th>First Name:</th>
+            <td>Bill Gates</td>
+        </tr>
+        <tr>
+            <th>Telephone:</th>
+            <td rowspan="2">
+                <table borcer="0">
+                    <tr>
+                        <td>555 77 854</td>
+                        <td>555 77 855</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr><th>Telephone:</th></tr>
+    </table>
+    <!-- Bài 3 -->
+    <table border="1" style="margin-top:5vh;font-family:Arial, sans-serif;border-collapse: collapse;">
+        <tr>
+            <th style="padding: 0.4vh;background-color: #2373e3;color: white;text-align: left;">STT</th>
+            <th style="background-color: #2373e3;color: white;text-align: left;">Tên bài ví dụ</th>
+        </tr>
+        <tr>
+            <td style="padding: 0.4vh; width: 4.5vh; background-color: #fff;"
+                onmouseover="this.style.backgroundColor='lightgray';" 
+                onmouseout="this.style.backgroundColor='#fff';"> 
+                1
+            </td>
+            <td style="width: 37vh; background-color: #fff;"
+                onmouseover="this.style.backgroundColor='lightgray';"
+                onmouseout="this.style.backgroundColor='#fff';">
+                <a href="Ex_VB.html" 
+                   style="text-decoration: none; color: black; transition: color 0.1s; position: relative;"
+                   onmouseover="this.style.color='red';"
+                   onmouseout="this.style.color='black';">
+                   Ví dụ về định dạng VB
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0.4vh; background-color: #fff;"
+                onmouseover="this.style.backgroundColor='lightgray';"
+                onmouseout="this.style.backgroundColor='#fff';">
+                2
+            </td>
+            <td style="padding: 0.4vh; background-color: #fff;"
+                onmouseover="this.style.backgroundColor='lightgray';"
+                onmouseout="this.style.backgroundColor='#fff';">
+                <a href="Ex_hinh_anh.html"
+                   style="text-decoration: none; color: black; transition: color 0.1s; position: relative;"
+                   onmouseover="this.style.color='red';"
+                   onmouseout="this.style.color='black';">
+                   Ví dụ về hình ảnh
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0.4vh; background-color: #fff;"
+                onmouseover="this.style.backgroundColor='lightgray';"
+                onmouseout="this.style.backgroundColor='#fff';">
+                3
+            </td>
+            <td style="padding: 0.4vh; background-color: #fff;"
+                onmouseover="this.style.backgroundColor='lightgray';"
+                onmouseout="this.style.backgroundColor='#fff';">
+                <a href="Ex_Table.html"
+                   style="text-decoration: none; color: black; transition: color 0.1s; position: relative;"
+                   onmouseover="this.style.color='red';"
+                   onmouseout="this.style.color='black';">
+                   Ví dụ về table
+                </a>
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>

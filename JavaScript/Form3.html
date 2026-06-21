@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validate(this)" action="/action_page.php">
+        <label for="pwd">Password:</label>
+            <input type="password" id="pwd" name="pwd" title="Eight or more characters">
+            <button type="submit">Submit</button>
+
+    </form>
+    <script>
+        function validate(form){
+            var reg = new regexp(".{8, }");
+            if(reg.test(form.pwd.value) == false)   {
+                alert(form.pwd.title);
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+</body>
+</html>

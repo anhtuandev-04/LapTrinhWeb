@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*giao dien basic body*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+/* giao dien header*/
+header{
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .logo img{
+    height: 40px;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+}
+nav ul li{
+    margin-right: 20px;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+.banner{
+    text-align: center;
+    padding: 60px 20px;
+}
+.banner h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.banner p{
+    font-size: 20px;
+}
+/*cac san pham*/
+.products{
+    padding: 40px 20px;
+    text-align: 20px;
+}
+.products h2{   
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+/*danh sach san pham*/
+.products-list{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.product{
+    background-color: #fff;
+    padding: 20px;
+    margin: 10px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;/* giup thanh phan ben trong xep theo cot*/
+    height: 100%;
+}
+.product img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+.product h3{
+    text-align: center;
+    font-size: 24px;
+    margin: 15px 0;
+}
+.product p{
+    text-align: center;
+    font-size: 18px;
+    margin: 10px 0;
+}
+.product button{
+    width: 100%;
+    padding:  10px 20px;
+    background-color: #64696a;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.product button:hover{
+    background-color: #333;
+}
+.product h3, .product p, .product button {
+    margin: 10px 0; /*khoang cach giua cac ptu*/
+}
+/*footer*/
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/*size cho dien thoai*/
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product {
+        width: 90%;
+    }
+
+    .product-detail .product-info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-detail img {
+        width: 80%;
+    }
+    /*toi uu hoa cho dien thoai*/
+    .product-info img {
+        width: 90%;
+    }
+
+    .product-description {
+        font-size: 16px;
+    }
+
+    #cart-table {
+        width: 100%;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    .search-container {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #search-box {
+        width: 90%;
+        padding: 10px;
+    }
+}
+
+/*trang chi tiet san pham*/
+.product-detail {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    width: 100%;
+}
+
+.product-info img {
+    width: 70%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.product-description {
+    font-size: 18px;
+    color: #333;
+}
+
+.product-description p {
+    margin-bottom: 10px;
+}
+
+#add-to-cart {
+    padding: 12px 30px;
+    background-color: #007aff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+#add-to-cart:hover {
+    background-color: #0056b3;
+}
+
+/*trang gio hang*/
+.cart {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cart h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+#cart-table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#cart-table th, #cart-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+#cart-table th {
+    background-color: #f2f2f2;
+    font-size: 20px;
+}
+
+#cart-table td {
+    font-size: 18px;
+}
+
+#checkout {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#checkout:hover {
+    background-color: #218838;
+}
+
+/*thanh tim kiem*/
+.search-container {
+    position: relative;
+    width: 300px;
+    margin: 0 auto;
+}
+
+#search-box {
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 0px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+#search-box:focus {
+    border-color: #000000;
+}
+
+.search-button {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #333;
+}
+.search-button i {
+    font-size: 20px;
+}
+
+/* Button styling for Buy Now and Add to Cart */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#add-to-cart {
+    background-color: #007aff;
+    color: white;
+    margin-right: 10px;
+}
+
+#add-to-cart:hover {
+    background-color: #005bb5;
+    transform: scale(1.05);
+}
+
+#buy-now {
+    background-color: #ff2d55;
+    color: white;
+}
+
+#buy-now:hover {
+    background-color: #d92645;
+    transform: scale(1.05);
+}
+
+/* Checkout section styling */
+#checkout-section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+#checkout-table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+
+#checkout-table th, #checkout-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#checkout-table th {
+    background-color: #f2f2f2;
+}
+
+#confirm-payment {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#confirm-payment:hover {
+    background-color: #218838;
+}
+

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập Event</title>
+    <script LANGUAGE="JavaScript">
+        function checkNum(num){
+            if (num == ""){
+                alert("Please enter a number");
+                return false;
+            }
+            if (isNaN(num)){
+                alert("Please enter a numeric value");
+                return false;
+            }
+            else alert("Thank you");
+        }
+        </script>
+</head>
+<body bgColor=white>
+    <form>
+        Please enter a number:
+        <input tve=text size=5 onChange="checkNum(this.value)">
+    </form>
+</body>
+</html>

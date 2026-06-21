@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function employee_info(name, age, experience) {
+            this.name = name;
+            this.age = age;
+            this.experience= experience;
+        }
+        //tạo đối tượng
+        var empMary = new employee_info("Đinh Trung Vĩnh", "20", "5 years");
+        //hiển thị thông tin của empMary
+        alert("Name: "+empMary.name + "\n" + "Age: "+empMary.age + "\n" + "Experience: "+empMary.experience);
+    </script>
+</body>
+</html>

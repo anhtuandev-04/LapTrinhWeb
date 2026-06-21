@@ -1,0 +1,37 @@
+﻿@{
+    ViewBag.Title = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@Html.DropDownList("Loaitin", ViewData["Loaitin"] as SelectList)
+
+<h2>Create</h2>
+
+@using (Html.BeginForm("Create", "Tintuc", FormMethod.Post))
+{
+    @Html.ValidationSummary(true)
+    <fieldset>
+        <legend>Tạo Mới</legend>
+        <p>
+            Tiêu đề tin:
+            @Html.TextBox("Tieudetin")
+            @Html.ValidationMessage("Tieudetin") 
+            @ViewData["Loi"]
+        </p>
+        <p>
+            Loại tin:
+            @Html.DropDownList("Loaitin", ViewData["Loaitin"] as SelectList)
+        </p>
+        <p>
+            Nội dung tin:
+            @Html.TextArea("Noidungtin")
+            @Html.ValidationMessage("Noidungtin") 
+            @ViewData["Loi1"]
+        </p>
+        <p>
+            <input type="submit" value="Create" />
+        </p>
+    </fieldset>
+}
+<div>
+    @Html.ActionLink("Quay lại danh sách", "Index")
+</div>

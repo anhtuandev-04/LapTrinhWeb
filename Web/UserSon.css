@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.top-bar {	
+	position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+	z-index: 1000; /*Đảm bảo hiển thị trên các phần khác */
+	transition: transform 0.95s; /* Để tạo hiệu ứng khi top-bar xuất hiện/mất đi */
+}
+
+.menu-item {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+}
+
+.search-box {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 180px;
+}
+
+.menu-item:first-child {
+    margin-left: auto;
+}
+
+.menu-item:last-child {
+    margin-right: auto;
+}
+
+.image-container {
+	top:0px;
+    width: 100%;
+    height:700px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    width:100%;
+    height:700px;
+    object-fit: cover;
+    position: absolute;
+    transition: opacity 2s;
+}
+
+/*Box ngang*/
+.color-box {
+    background-color: #333; /* Chọn màu tương tự thanh menu */
+    color: white; /* Màu chữ trắng để tương phản */
+    padding: 10px 20px; /* Khoảng cách giữa nội dung và biên */
+    text-align: center; /* Căn giữa nội dung */
+	font-size:12px;
+}
+
+/*4 sản phẩm*/
+
+.product-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+	/*thêm*/
+ 	max-width: 100%;
+    overflow-x: auto;
+}
+
+.product-box {
+    width: calc(15% - -20px); /* độ rộng với kcách giữa các sp */
+	height: 335px;  /*Chiều cao cố định của mỗi sp */
+    text-align: center;
+	color:#333;
+    border: 1px solid #333;
+    padding: 8px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+	float: left;  /*Để sản phẩm đc xếp cạnh nhau */
+    box-sizing: border-box; /* Để padding ko lm đổi size box */
+}
+
+.product-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 7px;
+	
+}
+
+.product-box h3 {
+    font-size: 18px;
+}
+
+.product-box p {
+    font-size: 14px;
+}
+
+.product-box {
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.product-box:hover {
+  transform: scale(0.97); 
+  box-shadow: 0 5px 8px rgba(255, 0, 0, 0.4);
+}
+
+
+
+.image-sport {
+	top:0px;
+    width: 100%;
+    height:450px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sport img {
+	width:20%;
+    height:20%;
+    object-fit: cover;
+	margin-left: 2.5%;
+	margin-right: 2%;
+}

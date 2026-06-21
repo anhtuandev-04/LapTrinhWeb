@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM Bài 6</title>
+    <style>
+
+        table {
+            width: 600px;
+            border: 1px solid #000;
+            margin: 50px auto;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        td:first-child {
+            text-align: right;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #fff;
+            margin: 0;
+            padding: 10px 1vh;
+        }
+
+        .header {
+            background-color: #003366;
+            color: #fff;
+            text-align: right;
+            font-weight: bold;
+        }
+
+        input[type="text"], 
+        textarea, select
+         {
+            width: 35vh;
+            padding: 5px;
+            font-size: 14px;
+        }
+
+        select{
+            width: 5%;
+            height: 5vh;
+            font-size: 12px;
+        }
+        textarea {
+            width: 40vh;
+            height: 60px;
+            resize: none;
+        }
+
+        input[type="submit"], 
+        input[type="reset"] {
+            font-weight: bold;
+            padding: 5px 15px;
+            background-color: #e0e0e0;
+            border: 1px solid #999;
+            cursor: pointer;
+            font-size: 14px;
+            margin-right: 10px;
+        }
+
+        input[type="submit"]:last-child {
+            margin-right: 0;
+        }
+
+        input[type="checkbox"], 
+        input[type="radio"] {
+            margin-left: 5px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <td colspan="2" class="header">
+                <h2><i>APPLICATION FORM</i></h2>
+            </td>
+        </tr>
+        <tr>
+            <td>First Name :</td>
+            <td><input type="text" name="first-name" placeholder="Enter your first name"></td>
+        </tr>
+        <tr>
+            <td>Education :</td>
+            <td>
+                <input type="checkbox" id="graduate" name="education" value="Graduate">
+                <label for="graduate">Graduate</label>
+                <input type="checkbox" id="post-graduate" name="education" value="Post Graduate" style="margin-left: 10px;">
+                <label for="post-graduate">Post Graduate</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Gender :</td>
+            <td>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female" style="margin-left: 10px;">
+                <label for="female">Female</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Salary :</td>
+            <td><input type="text" name="salary" placeholder="Enter your salary"></td>
+        </tr>
+        <tr>
+            <td>Remarks :</td>
+            <td><textarea name="remarks" placeholder="Enter your remarks."></textarea></td>
+        </tr>
+        <tr>
+            <td>Country :</td>
+            <td>
+                <select name="country" style="width: 13vh;">
+                    <option value="Australia">Australia</option>
+                    <option value="Vietnam">Vietnam</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <input type="submit" value="SUBMIT">
+                <input type="reset" value="RESET">
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

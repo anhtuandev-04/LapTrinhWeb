@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function myFunc(str) {
+            alert("hi " + str);
+        }
+
+        function test(msg, myFunc) {
+            alert(msg);
+            myFunc(msg);
+        }
+
+        test("Đinh Trung Vĩnh", myFunc);
+
+        // Output
+        // Tên sinh viên
+        // hi Tên sinh viên  <-- called by myFunc
+    </script>
+</body>
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function myFunc(str) {
+            console.log("hi " + str);
+        }
+
+        function test(msg, myFunc) {
+            console.log(msg);
+            myFunc(msg);
+        }
+
+        test("Đinh Trung Vĩnh", myFunc);
+
+        // Output
+        // Tên sinh viên
+        // hi Tên sinh viên  <-- called by myFunc
+    </script>
+</body>
+</html> -->

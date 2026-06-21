@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        h1 {
+            text-align: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="chuchay">Khoa CNTT_DH DNC</h1>
+
+    <script>
+        var str = 'Khoa CNTT_DH DNC';
+        for ( var i = str.length;i<100;i++) {
+            str += ' ';
+        }
+
+        function ChuChay() {
+            // window.status = str; cũ ko còn đc hổ trợ
+            document.getElementById("chuchay").textContent = str;
+            //thay đổi place các ký tự
+            str = str.substr(1) + str.substr(0, 1);
+            //lập lại sao 50 mili s
+            setTimeout(ChuChay, 50);
+        }
+        ChuChay();
+    </script>
+</body>
+</html>

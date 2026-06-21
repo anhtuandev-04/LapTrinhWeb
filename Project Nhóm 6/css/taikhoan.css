@@ -1,0 +1,253 @@
+.containTaikhoan {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  z-index: 14;
+  background-color: rgba(44, 69, 88, 0.9);
+  transition: .2s ease;
+  transform: scale(0);
+  /* ẩn đi lúc vào web */
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: center; /* Căn giữa theo chiều ngang */
+}
+
+.containTaikhoan .close {
+  /* nút tắt form */
+  position: absolute;
+  top: 10px;
+  right: 10px; 
+  font-size: 2rem;
+  width: 1em;
+  height: 1em;
+  line-height: 1em;
+  text-align: center;
+  color: #aaa;
+  cursor: pointer;
+  transition: .2s ease;
+  border: none;
+  background: transparent; /*nền trong suốt*/
+}
+
+.containTaikhoan .close:hover {
+  color: #fff;
+  background-color: rgba(255, 0, 0, 0.7); 
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.taikhoan {
+  background: rgba(19, 35, 47, 0.9);
+  padding: 40px;
+  max-width: 600px;
+  width: 90%; /* Đặt chiều rộng tối đa cho thiết bị di động */
+  margin: 0; /* Loại bỏ margin bên ngoài */
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative; /* Để có thể định vị nút đóng */
+}
+
+.taikhoan,
+.taikhoan * {
+  box-sizing: border-box;
+  /* box sizing cho .taikhoan và mọi thằng trong .taikhoan */
+}
+
+.taikhoan a {
+  text-decoration: none;
+  color: #1ab188;
+  transition: .5s ease;
+}
+
+.taikhoan a:hover {
+  color: #179b77;
+}
+
+.tab-group {
+  /* khung chọn log in, sign up */
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+}
+
+.tab-group:after {
+  /* sửa lỗi mất height do float */
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.tab-group li a {
+  /* nút Đăng nhập - Đăng kí */
+  display: block;
+  padding: 15px;
+  background: rgb(255, 249, 249);
+  color: #000000;
+  font-size: 20px;
+  float: left;
+  width: 50%;
+  text-align: center;
+  cursor: pointer;
+  transition: .5s ease;
+}
+
+.tab-group li a:hover {
+  background: #048ce76b;
+  color: #ffffff;
+}
+
+.tab-group .active a {
+  background: #276a9b;
+  color: #ffffff;
+}
+
+.tab-content>div {
+  display: block;
+}
+
+.tab-content>div:last-child {
+  display: none;
+  /* ẩn signup (last-child của tab-content) lúc mới vào web */
+}
+
+.taikhoan h1 {
+  text-align: center;
+  color: #ffffff;
+  font-weight: 400; 
+  margin: 0 0 20px;
+}
+
+.taikhoan label {
+  position: absolute;
+  -webkit-transform: translateY(6px);
+  transform: translateY(6px);
+  left: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  transition: all 0.25s ease;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  /* https://www.w3schools.com/cssref/playit.asp?filename=playcss_backface-visibility */
+  pointer-events: none;
+  /* kiến label không thể ấn => ấn vào input sẽ ko bị vướng label */
+  font-size: 22px;
+}
+
+.taikhoan label .req {
+  /* dấu sao * */
+  margin: 2px;
+  color: #b1931a;
+}
+
+.taikhoan label.active {
+  /* dịch chuyển label lên, khi focus vào input */
+  -webkit-transform: translateY(-25px);
+  transform: translateY(-25px);
+  left: 2px;
+  font-size: 17px;
+}
+
+.taikhoan label.active .req {
+  /* khi dịch chuyển label thì cùng lúc ẩn dấu sao đi */
+  opacity: 0;
+}
+
+.taikhoan label.highlight {
+  /* đổi màu label đc dịch lên */
+  color: #ffffff;
+}
+
+.taikhoan input,
+.taikhoan textarea {
+  font-size: 18px;
+  display: block;
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  padding: 5px 10px;
+  background: none;
+  background-image: none;
+  border: 1px solid #a0b3b0;
+  color: #ffffff;
+  border-radius: 5px;
+  transition: border-color .25s ease, box-shadow .25s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  background-color: rgba(19, 35, 47, 0.8);
+}
+
+.taikhoan input:focus,
+.taikhoan textarea:focus {
+  outline: none;
+  border-color: #2184b5;
+  box-shadow: 0 0 5px rgba(46, 169, 136, 0.5);
+}
+
+.taikhoan textarea {
+  border: 2px solid #a0b3b0;
+  resize: vertical;
+}
+
+.taikhoan input::placeholder,
+.taikhoan textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5); /* Màu chữ cho placeholder */
+  opacity: 0.8; /* Độ mờ của placeholder */
+}
+
+.field-wrap {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.top-row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.top-row>div {
+  float: left;
+  width: 48%;
+  margin-right: 4%;
+}
+
+.top-row>div:last-child {
+  margin: 0;
+}
+
+.taikhoan .button {
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 15px 0;
+  font-size: 1.5rem;
+  /* https://www.w3schools.com/cssref/css_units.asp */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  /* khoảng cách giữa các kí tự */
+  background: #07b8aa;
+  color: #ffffff;
+  transition: all 0.5s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.taikhoan .button:hover,
+.button:focus {
+  background: #0b64cb;
+}
+
+.taikhoan .button-block {
+  display: block;
+  width: 100%;
+}
+
+.taikhoan .forgot {
+  margin-top: -20px;
+  text-align: right;
+}

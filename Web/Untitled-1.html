@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoN BoT</title>
+<!--<link rel="stylesheet" href="UserSon.css">-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.top-bar {    
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 15px 2%;
+    display: flex;
+    align-items: center;
+    z-index: 1000; 
+    transition: transform 0.95s; 
+}
+
+.menu-item {
+    text-decoration: none;
+    color: white;
+    margin: 0 2%;
+}
+
+.search-input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #6a6766;
+    border-radius: 5px;
+    font-size: 16px;
+    max-width: 100%;
+    width: 50%;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #af6060;
+    outline: none;
+}
+
+.menu-item:first-child {
+    margin-left: auto;
+}
+
+.menu-item:last-child {
+    margin-right: auto;
+}
+
+.image-container {
+    width: 100%;
+    height: auto;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    width: 100%;
+    object-fit: cover;
+    transition: opacity 2s;
+}
+
+.color-box {
+    background-color: #333; 
+    color: white; 
+    padding: 10px 20px; 
+    text-align: center; 
+    font-size: 12px;
+}
+
+.product-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.product-box {
+    width: calc(25% - 20px);
+    text-align: center;
+    color: #333;
+    border: 1px solid #333;
+    padding: 8px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-sizing: border-box; 
+}
+
+.product-box img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 7px;
+}
+
+.product-box h3 {
+    font-size: 18px;
+}
+
+.product-box p {
+    font-size: 14px;
+}
+
+.product-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.product-box:hover {
+    transform: scale(0.97); 
+    box-shadow: 0 5px 8px rgba(255, 0, 0, 0.4);
+}
+
+.image-sport {
+    background-color: #333333;
+    width: 100%;
+    height: auto;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    gap: 20px;
+}
+
+.sport img {
+    max-width: 300px;
+    width: 100%;
+    max-height: 200px;
+    height: auto;
+    object-fit: cover;
+}
+
+@media(max-width: 768px){
+    .sport img{
+        max-width: 250px;
+    }
+}
+
+@media(max-width: 480px){
+    .sport img{
+        max-width: 200px;
+    }
+}
+
+.buy-button {
+    padding: 5% 35%;
+    background-color: #585252;
+    color: #fff;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    outline: none;
+}
+
+.buy-button:hover {
+    background-color:  #b02a45;
+    transform: translateY(-10px); 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); 
+}
+
+.buy-button:active {
+    transform: translateY(0); 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.write-space {
+    max-width: 400px;
+    width: 100%;
+    text-align: left;
+    background-color: #333333;
+    padding: 20px; 
+}
+
+@media (max-width: 768px) {
+    .write-space {
+        width: 90%; 
+        padding: 15px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .write-space {
+        padding: 10px; 
+    }
+}
+    </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <a href="#" class="menu-item"><i class="fas fa-home"></i> Trang chủ</a>
+    <a href="#" class="menu-item"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+    <a href="#" class="menu-item"><i class="fas fa-filter"></i> Lọc sản phẩm</a>
+    <a href="#" class="menu-item"><i class="fas fa-credit-card"></i> Thanh toán</a>
+    <a href="Dangnhap.html" class="menu-item"><i class="fas fa-user"></i>Tài Khoản</a>
+</div>
+
+<div class="image-container" id="imageContainer">
+    <img id="imageDisplay" src="https://streetstyleshop.vn/wp-content/uploads/2022/04/the-thao-nam-moi-nhat-5.jpg" alt="Hình ảnh">
+</div>
+    
+    <div class="color-box">
+  <p>SoN BoT</p>
+    <input type="text" placeholder="Tìm thông tin sản phẩm" class="search-input"> <!-- Thêm class 'search-input' -->
+</div>
+    <div class="product-boxes">
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/04/the-thao-nam-moi-nhat-5.jpg" alt="Sản phẩm 1">
+        <h3>Sản phẩm 1</h3>
+        <p>Giá: ₫200.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+
+    <div class="product-box">
+        <img src="https://giaycaohon.com/temp/-uploaded-san%20pham-2022-HQ0486_gi%C3%A0y%20t%C4%83ng%20chi%E1%BB%81u%20cao%202022_thumb_800x800.jpg" alt="Sản phẩm 3">
+        <h3>Sản phẩm 3</h3>
+        <p>Giá: ₫215.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+
+    <div class="product-box">
+        <img src="https://lakinta.vn/wp-content/uploads/2022/12/giay-the-thao-nam-giay-sneaker-nam-36.jpg" alt="Sản phẩm 4">
+        <h3>Sản phẩm 4</h3>
+        <p>Giá: ₫146.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+    <div class="product-box">
+        <img src="https://down-vn.img.susercontent.com/file/f4e5513c49c069a334e03aba0a3c0fe8" alt="Sản phẩm 5">
+        <h3>Sản phẩm 5</h3>
+        <p>Giá: ₫189.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+
+    <div class="product-box">
+        <img src="https://img.lazcdn.com/g/p/0eb9d14fe368725bb5d2336dceffab3d.jpg_720x720q80.jpg" alt="Sản phẩm 6">
+        <h3>Sản phẩm 6</h3>
+        <p>Giá: ₫175.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+
+    <div class="product-box">
+        <img src="https://img.lazcdn.com/g/p/48ab4c8c1985e534b71e06178d0e22d3.jpg_960x960q80.jpg_.webp" alt="Sản phẩm 7">
+        <h3>Sản phẩm 7</h3>
+        <p>Giá: ₫180.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+
+    <div class="product-box">
+        <img src="https://vn-test-11.slatic.net/p/8fd4a35371e4d07652bdba995175822c.jpg" alt="Sản phẩm 8">
+        <h3>Sản phẩm 8</h3>
+        <p>Giá: ₫160.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+        
+    <div class="product-box">
+        <img src="https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg" alt="Sản phẩm 2">
+        <h3>Sản phẩm 2</h3>
+        <p>Giá: ₫150.000</p>
+        <button class="buy-button">Mua</button>
+    </div>
+</div>
+    <div class="color-box">
+<!--   <p>SoN BoT</p>-->
+</div>
+    <div class="sport">
+            <img src="https://www.prudential.com.vn/export/sites/prudential-vn/vi/.thu-vien/hinh-anh/pulse-nhip-song-khoe/song-khoe/2022/the-duc-the-thao-nang-cao-suc-khoe-the-chat-va-tinh-than-1200x800-3.jpg" alt="Thể Thao">
+        <img src="https://myshoes.vn/image/catalog/blog/18.11/giay-chinh-hang-bao-ve-doi-chan.png" alt="Thể Thao">
+        <img src="https://www.prudential.com.vn/export/sites/prudential-vn/vi/.thu-vien/hinh-anh/pulse-nhip-song-khoe/song-khoe/2022/the-duc-the-thao-nang-cao-suc-khoe-the-chat-va-tinh-than-1200x800-2.jpg" alt="Thể Thao">
+    	
+		<div class="write-space">
+			<a href="#" target="_blank"><p>
+				Fb: SoN_BoT</p></a>
+        	<p>Email: haison9777@gmail.com</p>
+        	<p>Phone: +84 123 456 789</p>
+			<p>Zalo: +84 123 456 789</p>
+			<p>Web:............</p>
+		</div>
+    </div>
+    <div class="color-box">
+   <p>SoN BoT</p>
+</div>
+
+<script>
+// Hình ảnh từ SQL  
+    const images = ['https://theme.hstatic.net/200000313207/1001020472/14/slider_2.jpg?v=40','https://streetstyleshop.vn/wp-content/uploads/2022/04/the-thao-nam-moi-nhat-5.jpg', 'https://streetstyleshop.vn/wp-content/uploads/2022/05/the-thao-nam-chat-10.jpg', 'https://giaycaohon.com/temp/-uploaded-san%20pham-2022-HQ0486_gi%C3%A0y%20t%C4%83ng%20chi%E1%BB%81u%20cao%202022_thumb_800x800.jpg','https://lakinta.vn/wp-content/uploads/2022/12/giay-the-thao-nam-giay-sneaker-nam-36.jpg'];
+    let index = 0;
+    const imageElement = document.getElementById('imageDisplay');
+
+    function showNextImage() {
+        imageElement.style.opacity = 0; // Biến mất hình ảnh hiện tại
+        setTimeout(() => {
+            index = (index + 1) % images.length; // Chuyển sang ảnh tiếp trong mảng
+            imageElement.src = images[index]; // Hiển thị ảnh ms
+            imageElement.style.opacity = 1; // Hiển thị hình ảnh với opacity 1(trong suốt) sau khi biến mất
+        }, 1200); // 2 giây để biến mất trước khi hiển thị ảnh ms
+    }
+
+    // Hiển thị hình ảnh đầu tiên
+    imageElement.src = images[index];
+    setInterval(showNextImage, 3400); // Thay đổi hình sau mỗi 4 giây
+
+        let lastScrollTop = 0;
+    const topBar = document.querySelector('.top-bar');
+    const topBarHeight = topBar.offsetHeight;
+    let isTopBarVisible = true;
+
+    window.addEventListener("scroll", function() {
+        let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+        if (currentScroll > lastScrollTop && isTopBarVisible) {
+            // Cuộn xuống và top-bar đang hiển thị, ẩn top-bar
+            topBar.style.transform = `translateY(-100%)`;
+            isTopBarVisible = false;
+        } else if (currentScroll < lastScrollTop && !isTopBarVisible) {
+            // Cuộn lên và top-bar đã bị ẩn, hiển thị top-bar
+            topBar.style.transform = 'translateY(0)';
+            isTopBarVisible = true;
+        }
+
+        lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+    });
+</script>
+
+</body>
+
+</html>

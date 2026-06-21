@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập Event</title>
+</head>
+<body>
+        <label for="txtInput">Enter a skill: </label>
+        <input type="text" id="txtInput" >
+        <button id="btn">Add</button>
+        <hr/>
+        <p>Your technical skills: </p>
+        <ul id="list"></ul>
+        <script>
+            var btn = document.getElementById('btn');
+            var input = document.getElementById('txtInput');
+            var list = document.getElementById('list');
+            btn.onclick = function () {
+            var child = document.createElement('li');
+            child.textContent = input.value;
+            input.value= null;
+            input.focus();
+            list.appendChild(child);
+            }
+        </script>
+</body>
+</html>                                   

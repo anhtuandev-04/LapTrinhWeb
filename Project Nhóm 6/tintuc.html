@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Tin tức - Thế giới điện thoại</title>
+    <link rel="shortcut icon" href="img/favicon.ico.ico" />
+
+    <!-- Load font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+        crossorigin="anonymous">
+
+    <!-- our files -->
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/topnav.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/taikhoan.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/tintuc.css">
+
+    <!-- js -->
+    <script src="data/products.js"></script>
+	<script src="js/dungchung.js"></script>
+    <script>
+        window.onload = function () {
+            khoiTao();
+            // thêm tags (từ khóa) vào khung tìm kiếm
+            var tags = [ "iPhone", "Macbook", "AirPod"];
+            for (var t of tags) addTags(t, "index.html?search=" + t);
+        }
+
+    </script>
+
+</head>
+
+<body>
+    <script> addTopNav();</script>
+
+    <section style="min-height: 85vh">
+        <script> addHeader(); </script>
+
+        <div class="body-tintuc">
+            <div class="tintuc-info">
+                <a href="https://www.apple.com/vn/newsroom/2024/09/ios-18-is-available-today-making-iphone-more-personal-and-capable-than-ever/" target="_blank">
+                    <img src="img/tintuc/tintuc1.jpg">
+                    <h2>iOS 18 ra mắt từ hôm nay, giúp iPhone trở nên cá nhân hóa và đa năng hơn bao giờ hết</h2>
+                </a>
+                <br/>
+                <h5 id="store-info">Apple Store &emsp; <span id="current-time"></span></h5>
+            </div>
+            <div class="tintuc-info">
+                <a href="https://www.apple.com/vn/newsroom/2024/09/macos-sequoia-is-available-today/" target="_blank">
+                    <img src="img/tintuc/tintuc2.jpg">
+                    <h2>macOS Sequoia ra mắt hôm nay với tính năng Phản Chiếu iPhone, Apple Intelligence và nhiều cập nhật khác cho Mac</h2>
+                </a>
+                <br/>
+                <h5 id="store-info">Apple Store &emsp; <span id="current-time"></span></h5>
+            </div>
+            <div class="tintuc-info">
+                <a href="https://www.apple.com/vn/newsroom/2024/09/watchos-11-is-available-today/" target="_blank">
+                    <img src="img/tintuc/tintuc3.jpg">
+                    <h2>watchOS 11 ra mắt hôm nay</h2>
+                </a>
+                <br/>
+                <h5 id="store-info">Apple Store &emsp; <span id="current-time"></span></h5>
+            </div>
+            <div class="tintuc-info">
+                <a href="https://www.apple.com/vn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max/" target="_blank">
+                    <img src="img/tintuc/tintuc4.jpg">
+                    <h2>Apple ra mắt iPhone 16 Pro và iPhone 16 Pro Max</h2>
+                </a>
+                <br/>
+                <h5 id="store-info">Apple Store &emsp; <span id="current-time"></span></h5>
+            </div>
+            <div class="tintuc-info" style="border-bottom: 0;">
+                <a href="https://www.apple.com/vn/newsroom/2024/09/apple-introduces-all-new-airpods-4-with-industry-defining-audio-and-design/" target="_blank">
+                    <img src="img/tintuc/tintuc5.jpg" height="148px" width="224px;">
+                    <h2>Apple giới thiệu AirPods 4 hoàn toàn mới với âm thanh và thiết kế dẫn đầu ngành</h2>
+                </a>
+                <br/>
+                <h5 id="store-info">Apple Store &emsp; <span id="current-time"></span></h5>
+            </div> 
+
+        </div>
+
+    </section>
+
+    <script> addContainTaiKhoan(); </script>
+
+    <div class="footer">
+        <script>addFooter();</script>
+        
+    </div>
+
+    <i class="fa fa-arrow-up" id="goto-top-page" onclick="gotoTop()"></i>
+    <script>
+        function updateTime() {
+            const currentTime = new Date();
+            const hours = currentTime.getHours();
+            const minutes = currentTime.getMinutes();
+            
+            const formattedMinutes = minutes < 10 ? '0' + minutes : minutes;
+            document.getElementById('current-time').textContent = hours + ':' + formattedMinutes;
+        }
+        updateTime();
+        setInterval(updateTime, 100);  
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #8a2be2;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.leftcolumn {
+    flex: 70%;
+    padding: 20px;
+}
+
+.rightcolumn {
+    flex: 30%;
+    padding: 20px;
+    background-color: #f1f1f1;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+    background-color: #008CBA;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}

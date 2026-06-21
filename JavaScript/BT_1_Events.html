@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <p>Enter an expression:</p>
+    <input type="text" id="expression" />
+
+    <button onclick="calculate()">Calculate</button>
+
+    <p>Result:</p>
+    <input type="text" id="result" readonly />
+
+    <script>
+      function calculate() {
+        var expression = document.getElementById("expression").value;
+
+        try {
+          var result = eval(expression);
+
+          document.getElementById("result").value = result;
+        } catch (error) {
+          document.getElementById("result").value = "Invalid Expression";
+        }
+      }
+    </script>
+  </body>
+</html>

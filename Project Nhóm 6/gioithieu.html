@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Giới thiệu - Thế giới điện thoại</title>
+    <link rel="shortcut icon" href="img/favicon.ico.ico" />
+
+    <!-- Load font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+        crossorigin="anonymous">
+        
+    <!-- our files -->
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/topnav.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/taikhoan.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/gioithieu.css">
+
+    <!-- js -->
+    <script src="data/products.js"></script>
+	<script src="js/dungchung.js"></script>
+    <script>
+        window.onload = function () {
+            khoiTao();
+            // thêm tags (từ khóa) vào khung tìm kiếm
+            var tags = [ "iPhone", "Macbook", "AirPod"];
+            for (var t of tags) addTags(t, "index.html?search=" + t);
+        }
+    </script>
+
+</head>
+
+<body>
+    <script> addTopNav();</script>
+
+    <section style="min-height: 85vh">
+        <script> addHeader(); </script>
+
+        <div class="page-gt">
+            <h4 class="page-header">
+                Giới thiệu
+            </h4>
+            <div class="page-info">
+                <p>Apple Store là nơi phân phối chính thức và uy tín các sản phẩm công nghệ của Apple tại Việt Nam. Kể từ khi thành lập, chúng tôi đã không ngừng phát triển và mang đến cho khách hàng những sản phẩm công nghệ cao cấp, từ iPhone, MacBook đến các phụ kiện thông minh như AirPods, sạc không dây, và nhiều sản phẩm khác.</p>
+                <br />
+                <p>
+                    Chúng tôi tự hào là một trong những cửa hàng cung cấp sản phẩm Apple có đầy đủ các dòng sản phẩm mới nhất, chính hãng, với chất lượng đảm bảo tuyệt đối. Apple Store không chỉ là nơi mua sắm, mà còn là nơi khách hàng có thể trải nghiệm những công nghệ tiên tiến nhất, từ hệ điều hành iOS, macOS, cho đến các tính năng vượt trội trong từng sản phẩm.<br />
+                    Bên cạnh việc cung cấp các sản phẩm công nghệ hàng đầu, chúng tôi luôn chú trọng đến trải nghiệm mua sắm của khách hàng. Đội ngũ nhân viên của chúng tôi được đào tạo chuyên nghiệp và luôn sẵn sàng tư vấn, hỗ trợ để giúp khách hàng lựa chọn được sản phẩm phù hợp nhất với nhu cầu cá nhân và công việc.<br />
+                    Ngoài ra, chúng tôi còn cung cấp các dịch vụ hậu mãi như bảo hành, sửa chữa chính hãng và cập nhật phần mềm thường xuyên cho các thiết bị Apple, đảm bảo rằng sản phẩm của bạn luôn hoạt động ổn định và hiệu quả. Apple Store cam kết mang đến sự hài lòng cao nhất cho khách hàng bằng dịch vụ chăm sóc khách hàng tận tình và các chương trình ưu đãi đặc biệt.<br />
+                    Trong suốt những năm qua, chúng tôi luôn nhận được sự tin tưởng từ khách hàng và không ngừng nỗ lực để giữ vững vị trí dẫn đầu trong thị trường công nghệ. Mục tiêu của chúng tôi là trở thành địa chỉ mua sắm tin cậy và đồng hành cùng khách hàng trong hành trình khám phá công nghệ Apple.<br />
+                    Xin chân thành cảm ơn sự ủng hộ của quý khách hàng trong suốt thời gian qua. Chúng tôi hy vọng sẽ tiếp tục được phục vụ và mang đến cho khách hàng những trải nghiệm tuyệt vời nhất với các sản phẩm và dịch vụ của Apple Store trong tương lai.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script> addContainTaiKhoan(); </script>
+
+    <div class="footer">
+        <script>addFooter();</script>
+        
+    </div>
+
+    <i class="fa fa-arrow-up" id="goto-top-page" onclick="gotoTop()"></i>
+</body>
+
+</html>

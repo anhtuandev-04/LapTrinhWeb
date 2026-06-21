@@ -1,0 +1,55 @@
+.page-gt {
+    width: 90%;
+    margin: 50px auto;
+    max-width: 1200px;
+    padding: 0 15px;
+}
+
+.page-header {
+    height: auto;
+    background: pink;
+    line-height: 1.5;
+    padding: 10px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.page-info {
+    font-size: 1rem;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .page-gt {
+        width: 95%;
+        margin: 30px auto;
+        padding: 0 10px;
+    }
+
+    .page-header {
+        font-size: 1.3rem;
+        padding: 8px;
+    }
+
+    .page-info {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-gt {
+        width: 100%;
+        margin: 20px auto;
+        padding: 0 5px;
+    }
+
+    .page-header {
+        font-size: 1.1rem;
+        padding: 6px;
+    }
+
+    .page-info {
+        font-size: 0.85rem;
+    }
+}

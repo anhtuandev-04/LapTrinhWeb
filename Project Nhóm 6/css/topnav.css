@@ -1,0 +1,104 @@
+/* Top Navigation */
+	.top-nav {
+		display: inline-block;
+		flex-direction: column;
+		/* align-items: right; */
+		background: #f1f1f1;
+		width: 100%;
+		border-bottom: 1px #e1e1e1 solid;
+	}
+
+	/* Social Icon */
+		.social-top-nav {
+			float: none;
+			display: flex;
+			text-align: center;
+			margin-bottom: 10px;
+			justify-content:flex-start;
+		}
+		.social-top-nav a {
+			display: inline-block;
+			padding: 5px;
+			text-align: center;
+			font-size: 13px;
+			height: 2em;
+			width: 2em;
+			line-height: 2em;
+			color: gray;
+			background-color: #f1f1f1;
+			transition-duration: .2s;
+			display: inline-block;
+			margin: 0 5px;
+		}
+		/* hightlight icon fb, google, youtube .... when hover */
+		.social-top-nav a:hover { color: #fff; }
+		.fa-facebook:hover { background: #3B5998; }
+		.fa-twitter:hover { background: #55ACEE; }
+		.fa-google:hover { background: #dd4b39; }
+		.fa-youtube:hover { background: #bb0000; }
+	/* ======= End Social Icon ======= */
+
+	/* Quick link */
+		.top-nav-quicklink {
+			display: flex;
+			float: right;
+			text-align: center;
+			justify-content: flex-end;
+			flex-wrap: nowrap;
+		}
+		.top-nav-quicklink li {
+			display: inline-block;
+			font-size: 1em;
+			color: gray;
+			margin: 5px 0;
+		}
+		.top-nav-quicklink li a {
+			display: block;
+			color: gray;
+			padding: 8px 15px;
+			transition-duration: .15s;
+		}
+		.top-nav-quicklink li a:hover {
+			padding-top: 4px; 
+			border-bottom: 4px solid #000;
+			color: #000;
+		}
+		.top-nav-quicklink li a:hover i {
+			color: Dodgerblue;
+		}
+		@media only screen and (max-width: 768px) {
+			.top-nav-quicklink {
+				display: none; /* Ẩn các liên kết khi nhỏ hơn 768px */
+			}
+		
+			.menu-icon {
+				display: block; /* Hiện nút menu */
+				cursor: pointer; /* Con trỏ dạng tay khi di chuột */
+				font-size: 24px; /* Kích thước chữ lớn hơn */
+				text-align: right;
+				margin-right: 2vh;
+				padding: 10px;
+			}
+		
+			/* Khi menu được mở */
+			.top-nav.open .top-nav-quicklink {
+				display: flex; 
+				flex-direction: column;
+				width: 100%;
+				background: #f1f1f1;
+				border: 1px solid #e1e1e1;
+			}
+
+		}
+		/* Hiển thị các liên kết khi ở màn hình lớn */
+		@media only screen and (min-width: 769px) {
+			.menu-icon {
+				display: none; /* Ẩn nút menu */
+			}
+
+			.top-nav-quicklink {
+				display: flex; /* Hiện các liên kết khi lớn hơn 768px */
+			}
+		}
+	/* ======= End quick link ======= */
+/* ======= End Top navigation ======= */

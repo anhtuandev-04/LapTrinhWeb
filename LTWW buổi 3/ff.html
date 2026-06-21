@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập FORM bài 5</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 600px;
+            margin: 20px 0;
+            border: 1px solid black;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        td input[type="text"] {
+            width: 40px;
+            text-align: left;
+            border: 1px solid #ccc;
+            padding: 2px;
+        }
+
+        .total-row {
+            text-align: right;
+            padding-right: 10px;
+        }
+
+        input[type="submit"] {
+            padding: 5px 15px;
+            background-color: #E0E0E0;
+            border: 1px solid #999;
+            cursor: pointer;
+            font-size: 14px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <th>STT</th>
+                <th>Tên sản phẩm</th>
+                <th>Hãng sản xuất</th>
+                <th>Giá</th>
+                <th>Số lượng</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td style="text-align: left;">Apple iPad 2</td>
+                <td style="text-align: left;">Apple</td>
+                <td style="text-align: right;">17.000.000</td>
+                <td><input type="text" value="1"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td style="text-align: left;">Apple iPad Nano</td>
+                <td style="text-align: left;">SamSung</td>
+                <td style="text-align: right;">14.000.000</td>
+                <td><input type="text" value="2"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td style="text-align: left;">iPhone 4S</td>
+                <td style="text-align: left;">Apple</td>
+                <td style="text-align: right;">13.000.000</td>
+                <td><input type="text" value="1"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td style="text-align: left;">HTC Desire 2</td>
+                <td style="text-align: left;">HTC</td>
+                <td style="text-align: right;">12.000.000</td>
+                <td><input type="text" value="3"></td>
+            </tr>
+            <tr>
+                <td colspan="5" class="total-row">Tổng giá: 56.000.000 VND</td>
+            </tr>
+            <tr>
+                <td colspan="5" style="padding: 10px; text-align: center;">
+                    <input type="submit" value="Đồng ý và thanh toán">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

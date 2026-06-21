@@ -1,0 +1,13 @@
+h2{
+    font-family: 'Courier New', Courier, monospace;
+    color: red;
+    font-weight: 800;
+}
+p{
+    font-size: larger;
+    font-weight: bolder;
+}
+.highlight{
+    color:red;
+    background-color: yellow;
+}

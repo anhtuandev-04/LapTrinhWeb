@@ -1,0 +1,6 @@
+CREATE TABLE [dbo].[GioHang]
+(
+    [Id] INT NOT NULL PRIMARY KEY,
+    [MaUser] INT NOT NULL,
+    [NgayTao] DATETIME NOT NULL DEFAULT GETDATE()
+)

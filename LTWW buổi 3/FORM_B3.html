@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Stock Survey</title>
+    <style>
+        label, input {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body style=" display: flex;justify-content: center;align-items: center;height: 100vh;margin: 0;">
+    
+    <fieldset action="submit_survey.html" method="get" 
+        style="background-color: #FFFFE0; 
+        margin: 20px;
+        padding: 20px;
+        border: 2px solid #2018b7;
+        width: 500px;
+        justify-content: center;
+        align-items: center;
+        color: #071685;">
+       <legend><b>FORM ĐĂNG KÝ</b></legend>
+        
+        <h2>Sample Stock Survey</h2>
+        
+        <label><h4>Describe your investment experience:</h4></label><br>
+        <input type="radio" id="beginner" name="experience" value="beginner">
+        <label for="beginner">Beginner</label>
+        <input type="radio" id="intermediate" name="experience" value="intermediate">
+        <label for="intermediate">Intermediate</label>
+        <input type="radio" id="expert" name="experience" value="expert">
+        <label for="expert">Expert</label><br>
+        <label><h4>Types of Investments you make:</h4></label><br>
+        <input type="checkbox" id="stocks" name="investment_type" value="stocks">
+        <label for="stocks">Individual Stocks</label>
+        <input type="checkbox" id="options" name="investment_type" value="options">
+        <label for="options">Options</label>
+        <input type="checkbox" id="mutual_funds" name="investment_type" value="mutual_funds">
+        <label for="mutual_funds">Mutual Funds</label><br><br>
+        
+        <label for="stock_pick">What is your stock pick for this year?</label><br>
+        <input type="text" id="stock_pick" name="stock_pick"><br><br>
+        
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    
+</fieldset>
+
+</body>
+</html>

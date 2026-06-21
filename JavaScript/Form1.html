@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 1</title>
+</head>
+<body>
+
+<form>
+    <label>Nội dung:</label>
+    <input type="text" id="noidung" placeholder="Nhập đại đi rồi bấm hiển thị">
+    <br>
+    <button onclick="BT1()">Hiển thị</button>
+</form>
+
+<script>
+    //cần xuất giá trị trong input ra thì báo thư viện của id rồi gán value - gái trị
+    function BT1(){
+        var giatri = document.getElementById('noidung').value;
+        alert(giatri);
+    }
+</script>
+
+</body>
+</html>

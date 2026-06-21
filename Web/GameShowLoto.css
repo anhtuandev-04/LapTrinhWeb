@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cake {
+    width: 40%;
+    padding-top: 40%;
+    border-radius: 50%;
+    background-color: #fac8cd;
+    position: relative;
+}
+
+.slice {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(50% 50%, 0 0, 50% 0);
+    text-align: center;
+    line-height: 100%;
+}

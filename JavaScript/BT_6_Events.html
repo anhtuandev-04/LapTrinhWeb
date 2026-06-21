@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button value="2024" onclick="sayHi(this.value)">Click me</button>
+    <button id="test">Click me</button>
+<script>
+    var btn = document.getElementById('test');
+    btn.addEventListener('click', function() {
+        sayHi('Chào, Tôi tên là: Đinh Trung Vĩnh');
+    });
+
+    function sayHi(msg) {
+        alert(msg);    
+    }
+</script>
+</body>
+</html>

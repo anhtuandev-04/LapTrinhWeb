@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <!--Header-->
+    <header>
+        <div class="logo">
+            <img src="apple_logo.jpg" alt="logo">
+        </div> 
+        <div class="search-container">
+            <input type="text" id="search-box" placeholder="Search for products...">
+            <button class="search-button"><i class="fa fa-search"></i></button>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="">Products</a></li>
+                <li><a href="">Promotion</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Loi chao-->
+    <section class="banner">
+        <h1>Welcome to the Apple store</h1>
+        <p>Discover genuine Apple products at good prices</p>
+    </section>
+    <!--Danh sach san pham-->
+    <section class="products">
+        <h2>Featured Products</h2>
+        <div class="products-list">
+            <!--iPhone-->
+            <div class="product" data-product-id="iphone14">
+                <img src="iphone_14.jpg" alt="iphone">
+                <h3>iPhone 14</h3>
+                <p>20,000,000 ₫</p>
+                <button>Buy Now</button>
+            </div>
+            <!--MacBook-->
+            <div class="product" data-product-id="macbook">
+                <img src="Macbook_Pro.jpg" alt="MacBook">
+                <h3>Macbook Pro</h3>
+                <p>35,000,000 ₫</p>
+                <button>Buy Now</button>
+            </div>
+            <!--Airpod-->
+            <div class="product" data-product-id="airpod">
+                <img src="Airpod.jpg" alt="Airpod">
+                <h3>Airpod</h3>
+                <p>5,000,000 ₫</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </section>
+    <!--footer-->
+    <footer>
+        <p>&copy; 2024 Apple Store. All rights reserved</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

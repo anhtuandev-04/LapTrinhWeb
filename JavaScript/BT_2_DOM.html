@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="main">
+        <p>Nội dung 1</p>
+            Nội dung 2
+        <h3>Nội dung 3</h3>
+    </div>
+    <script>
+        var root = document.getElementById("main");
+        var els = root.children;
+        for(let i = 0; i < els.length; i++) {
+            console.log(els[i].textContent);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit List</title>
+</head>
+<body>
+    <h1>Fruit List</h1>
+    <ul id="fruit-list"></ul>
+
+    <script>
+        var fruits = ["apple", "orange", "cherry"];
+        var fruitList = document.getElementById('fruit-list');
+
+        fruits.forEach(function (e, i) {
+            var listItem = document.createElement('li');
+            listItem.textContent = i + "-" + e;
+            fruitList.appendChild(listItem);
+        });
+
+        // OUTPUT
+        // 0-apple
+        // 1-orange
+        // 2-cherry
+    </script>
+</body>
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var fruits = ["apple", "orange", "cherry"];
+        fruits.forEach(function (e, i) {
+            console.log(i + "-" + e);
+            alert("KQ:" + fruits);
+        });
+
+        // OUTPUT
+        // 0-apple
+        // 1-orange
+        // 2-cherry
+    </script>
+</body>
+</html> -->

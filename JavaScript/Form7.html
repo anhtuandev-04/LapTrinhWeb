@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>window Object</title>
+</head>
+<body>
+    <input type="button" value="Click to move to the next page" 
+    onclick="new_window();">
+    <script>
+        function new_window(){
+            if (window.confirm("Do you want to open a new page?")) {
+                window.open("https://www.youtube.com/", "_parent");
+            }
+            else
+            {
+                window.alert("In the Current Window");
+            }
+        }
+    </script>
+</body>
+</html>

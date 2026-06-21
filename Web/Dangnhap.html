@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #135783, #f4f4f4);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+		.top-bar {	
+	position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to bottom right, #135783, #f4f4f4);
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+	z-index: 1000; /*Đảm bảo hiển thị trên các phần khác */
+	transition: transform 0.95s; /* Để tạo hiệu ứng khi top-bar xuất hiện/mất đi */
+}
+
+.menu-item {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+}
+
+.search-box {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 180px;
+}
+
+.menu-item:first-child {
+    margin-left: auto;
+}
+
+.menu-item:last-child {
+    margin-right: auto;
+}
+        .container {
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            height: 400px;
+            width: 500px; /* Đã tăng chiều rộng của container để chứa cả hai box */
+            opacity: 0.8;
+            background: linear-gradient(to bottom right, #135783, #f4f4f4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .form-group button {
+            width: 100%;
+            padding: 10px;
+            background-color: #135783;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+
+        .form-group button:hover {
+            background-color: #0056f3;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin-right: 10px;
+            color: #fff;
+            background-color: #135783;
+            padding: 10px;
+            border-radius: 50%;
+            font-size: 18px;
+        }
+
+        /* Box đăng ký tài khoản mới */
+        .register-box {
+            position: absolute;
+            top: 0;
+            right: -100%; /* Đặt box Đăng ký bên phải của container */
+            width: 350px; /* Chiều rộng của box Đăng ký */
+            height: 100%;
+            background-color: #fff;
+            transition: transform 1s ease, right 1s ease; /* Thêm transition cho thuộc tính right */
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .show-register-box {
+            right: 0; /* Hiển thị box Đăng ký */
+        }
+
+    </style>
+</head>
+<body>
+	<div class="top-bar">
+    <a href="#" class="menu-item"><i class="fas fa-home"></i> Trang chủ</a>
+    <a href="#" class="menu-item"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a>
+    <input type="text" placeholder="Tìm thông tin sản phẩm" class="search-input"> <!-- Thêm class 'search-input' -->
+    <a href="#" class="menu-item"><i class="fas fa-filter"></i> Lọc sản phẩm</a>
+    <a href="#" class="menu-item"><i class="fas fa-credit-card"></i> Thanh toán</a>
+</div>
+
+    <div class="container">
+        <h1 class="text-center">Đăng nhập</h1>
+        <br>
+        <form>
+            <div class="form-group">
+                <label for="username">Tên người dùng hoặc Email:</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="form-group">
+                <button type="submit">Đăng nhập</button>
+            </div>
+        </form>
+        <div class="text-center">
+            <a href="#">Quên mật khẩu?</a>
+        </div>
+        <div class="social-icons text-center">
+            <a href="#"><i class="fab fa-google"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-weixin"></i></a>
+            <a href="#"><i class="fab fa-apple"></i></a>
+        </div>
+        <!-- Box đăng ký tài khoản mới -->
+        <div class="register-box" id="registerBox">
+            <h2 class="text-center">Đăng ký tài khoản mới</h2>
+            <form>
+                <div class="form-group">
+                    <label for="new-username">Nhập tên người dùng hoặc Gmail:</label>
+                    <input type="text" id="new-username" name="new-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="new-password">Nhập mật khẩu mới:</label>
+                    <input type="password" id="new-password" name="new-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-new-password">Nhập lại mật khẩu mới:</label>
+                    <input type="password" id="confirm-new-password" name="confirm-new-password" required>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Đăng ký mới</button>
+                </div>
+                <div>
+                    <h3 class="text-center">Hoặc</h3>
+                </div>
+                <div class="social-icons text-center">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-apple"></i></a>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const registerBox = document.getElementById('registerBox');
+
+            // Hiển thị box đăng ký trong 2 giây
+            setTimeout(function() {
+                registerBox.classList.add('show-register-box');
+            }, 2000);
+
+            // Ẩn box đăng ký khi chuột rời khỏi nó
+            registerBox.addEventListener('mouseleave', function() {
+                registerBox.classList.remove('show-register-box');
+            });
+
+            // Ngăn chặn việc ẩn box đăng ký khi chuột nằm trên nó
+            registerBox.addEventListener('mouseenter', function() {
+                clearTimeout(hideTimeout); // Hủy hẹn giờ ẩn box
+            });
+
+            let hideTimeout; // Biến để lưu trữ hẹn giờ ẩn box
+
+            // Hủy bỏ việc ẩn box nếu chuột rời khỏi box
+            registerBox.addEventListener('mouseleave', function() {
+                hideTimeout = setTimeout(function() {
+                    registerBox.classList.remove('show-register-box');
+                }, 2000); // Ẩn box sau 2 giây nếu chuột không nằm trên box
+            });
+        });
+    </script>
+</body>
+</html>

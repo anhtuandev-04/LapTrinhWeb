@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="mylist"></ul>
+    <script>    
+         var element = document.getElementById('mylist');
+        var fragment = document.createDocumentFragment();
+        var browsers = ['C#', 'JS', 'CSS'];
+        browsers.forEach(function (browser) {
+            var li = document.createElement('li');
+            li.textContent = browser;
+            fragment.appendChild(li);
+        });
+        element.appendChild(fragment);
+    </script>
+</body>
+</html>

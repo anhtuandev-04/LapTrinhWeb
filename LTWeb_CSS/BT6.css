@@ -1,0 +1,20 @@
+.class1{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+#p2{
+    color: green;
+    font-size: 18px;
+    font-weight: bold;
+}
+div{
+    color: blue;
+    font-size: 18px;
+    font-weight: bold;
+}
+#currentTime{
+    color: black;
+    font-size: 14px;
+    font-style: italic;
+}

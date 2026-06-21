@@ -1,0 +1,8 @@
+CREATE TABLE [dbo].[DonHang]
+(
+    [MaDonHang] INT NOT NULL PRIMARY KEY,
+    [MaUser] INT NOT NULL,
+    [NgayDatHang] DATETIME NOT NULL DEFAULT GETDATE(),
+    [TongTien] DECIMAL(18, 2) NOT NULL,
+    [TrangThai] NVARCHAR(50) NOT NULL
+)

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Stock Survey</title>
+    <style>
+        label, select {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        select {
+            width: 100%;
+        }
+    </style>
+</head>
+<body style=" 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;">
+    <form action="submit_survey.html" method="get" style="color: #130dc4;;background-color:#fdfd085e;padding: 20px;
+            border: 1px solid #000;width: 60vh;">
+        <h2 style="text-align: center;">Sample Stock Survey</h2>
+        
+        <label for="stock_buying_method"><h4>How do you buy your stocks?</h4></label>
+        <select id="stock_buying_method" name="stock_buying_method" style="width: 18vh;height: 3vh;">
+            <option value="online"></option>
+            <option value="online">1) On-Line</option>
+            <option value="touch_tone">2) Touch Tone Trading</option>
+            <option value="broker_assisted">3) Broker Assisted</option>
+            <option value="other">4) Other</option>
+        </select><br>
+        
+        <input type="submit" value="Submit" style="margin-top:5vh;width:10vh;height: 3.5vh;">
+        <input type="reset" value="Reset" style="margin-top:5vh;width:8vh;height: 3.5vh;">
+    </form>
+</body>
+</html>

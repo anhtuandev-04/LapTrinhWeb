@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm tra mật khẩu mạnh</title>
+</head>
+<body>
+    <h1>Kiểm tra mật khẩu mạnh</h1>
+    <form onsubmit="return formValidate()">
+        <label for="acc">Tài khoản:</label>
+        <input type="text" id="acc" name="acc"><br><br>
+
+        <label for="pass">Mật khẩu:</label>
+        <input type="password" id="pass" name="pass"><br><br>
+
+        <input type="submit" value="Kiểm tra">
+    </form>
+    <script>
+        function formValidate() {
+            // viết biểu thức chính quy trên 1 dòng không enter xuống dòng
+            var reg1 = new RegExp('.{6,}');
+            var reg2 = /^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}$/g;
+
+            var acc = document.getElementById("acc");
+            var pass = document.getElementById("pass");
+
+            if (!reg1.test(acc.value)) {
+                alert("Tài khoản phải >= 6 ký tự");
+                return false;
+            }
+
+            if (!reg2.test(pass.value)) {
+                alert("Vui lòng nhập mật khẩu mạnh!");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</body>
+</html>

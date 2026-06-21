@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm tra URL hợp lệ</title>
+    <script>
+        // Ví dụ: Sử dụng RegExp kiểm tra URL hợp lệ
+        function formValidate() {
+            // viết biểu thức chính quy trên 1 dòng không enter xuống dòng
+            var reg = /^(http(s)?:\/\/)?([\w]{3,})[.][a-zA-Z0-9-]+\.[a-zA-Z]{2,6}(\/[a-zA-Z0-9-._~:/?#[\]@!$&'()*+,;=]*)?$/g;
+
+            var url = document.getElementById("url");
+
+            if (!reg.test(url.value)) {
+                alert("Vui lòng nhập URL hợp lệ!");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <h1>Kiểm tra URL hợp lệ</h1>
+    <form onsubmit="return formValidate()" action="xuly.php" method="POST">
+        <label for="url">URL:</label>
+        <input type="text" id="url" name="url"><br><br>
+
+        <input type="submit" value="Kiểm tra">
+    </form>
+</body>
+</html>

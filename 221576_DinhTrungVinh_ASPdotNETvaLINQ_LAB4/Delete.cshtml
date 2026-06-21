@@ -1,0 +1,24 @@
+﻿@{
+    ViewBag.Title = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@model __221576_DinhTrungVinh.Models.Theloaitin
+
+<h2>Details</h2>
+
+<fieldset>
+    <legend>Fields</legend>
+    <div class="display-label">Id Loại tin: @Model.IDLoai</div>
+    <div class="display-label">Tên thể loại: @Model.Tentheloai</div>
+</fieldset>
+
+<p>
+    @Html.ActionLink("Sửa", "Edit", new { id = Model.IDLoai }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
+
+@using (Html.BeginForm("Delete", "Theloaitin", FormMethod.Post))
+{
+    @Html.HiddenFor(model => model.IDLoai)
+    <input type="submit" value="Xóa" />
+}
